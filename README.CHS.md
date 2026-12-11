@@ -1,4 +1,4 @@
-[简体中文](README.CHS.md) | [正體中文](README.CHT.md) | [English](README.md) | [日本語](README.JPN.md)
+[简体中文](README.CHS.md) | [正體中文](README.CHT.md) | [English](README.md) | [日本語](README.JPN.md) | [한국어](README.KOR.md) | [Français](README.FRA.md)
 
 # Rulia - 现代化设计的本地漫画阅读器
 
