@@ -1,1 +1,3 @@
-mod a {}
+fn main() {
+  println!("Rulia Reader");
+}
