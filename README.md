@@ -50,6 +50,8 @@ You can read changelog [here](https://github.com/LancerComet/RuliaReader/blob/ma
 
 ## Screenshots
 
+https://github.com/user-attachments/assets/f678119c-3136-4a20-a6bb-47fb0a5f166b
+
 ![main](/images/screenshot-01.png)
 ![bookshelf](/images/screenshot-02.png)
 ![reader](/images/screenshot-03.png)
